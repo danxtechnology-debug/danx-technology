@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DANX Technologie</title>
+<link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #080d1a;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px 15px;
+        }
+
+        h1 {
+            color: #00aaff;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        color: white;}button {
+    background-color: blue;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+          }button:hover {
+    background-color: darkblue;
+    cursor: pointer;
+      }a {
+    color: white;
+    text-decoration: none;
+        }a:hover {
+    color: blue;
+      }img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+      }section {
+    padding: 20px;
+    margin: 20px 0;
+      }footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+      }nav {
+    background-color: #000;
+    padding: 15px;
+    text-align: center;
+      }h2 {
+    color: white;
+    font-size: 28px;
+    text-align: center;
+      }header {
+    background-color: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+      }h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+      }.card {
+    background-color: #0b1f3a;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      }@media (max-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+      }* {
+    box-sizing: border-box;
+      }
+
+        button {
+            background-color: #008cff;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+        }form {
+    display: flex;
+    width: 90%;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 6px;
+    background: white;
+    border-radius: 40px;
+    box-shadow: 0 0 20px rgba(22, 140, 255, 0.25);
+}
+
+input[type="search"] {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 40px;
+}
+
+form button {
+    background: #168cff;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 35px;
+    font-weight: bold;
+      }form button:hover {
+    background: #005fc5;
+    box-shadow: 0 0 15px #168cff;
+    transform: scale(1.05);
+    transition: 0.3s;
+      }h1 span {
+    color: #168cff;
+    font-weight: bold;
+      }.main h1 {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px rgba(22, 140, 255, 0.25);
+      }@media (max-width: 600px) {
+    .main h1 {
+        font-size: 28px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    form button {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+      }.danx-footer {
+    color: #8290a5;
+    font-size: 13px;
+    margin-top: 25px;
+    letter-spacing: 1px;
+      }form button[type="reset"] {
+    background: #050b16;
+    color: white;
+    border: 1px solid #168cff;
+    margin-left: 5px;
+}
+
+form button[type="reset"]:hover {
+    background: #168cff;
+    color: white;
+    transition: 0.3s;
+      }
+    </style>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<header>
+    <h2>DANX TECHNOLOGY</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#apps">Our Apps</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+</header>
+    <h1>DANX</h1>
+
+    <h2>Bienvenue chez DANX Technologie</h2>
+
+    <p>
+        Notre vision est de connecter le monde
+        grâce à la technologie.
+    </p><p>Building Tomorrow's Technology.</p>
+
+    <button>Découvrir nos applications</button>
+
+<body>
+<footer><p>© 2026 DANX TECHNOLOGY. All rights reserved.</p><p>Follow us on social media</p><a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">YouTube</a><p>Building Tomorrow's Technology</p><p>Goma, Democratic Republic of the Congo</p>
+</footer><script>
+const searchForm = document.getElementById("danxInput").form;
+const searchInput = document.getElementById("danxInput");
+const historyList = document.getElementById("historyList");
+
+let history = JSON.parse(localStorage.getItem("danxHistory")) || [];
+
+function displayHistory() {
+    historyList.innerHTML = "";
+
+    history.forEach(function(item) {
+        const li = document.createElement("li");
+        li.textContent = item;
+
+  li.addEventListener("click", function() {
+    searchInput.value = item;
+  window.open("https://duckduckgo.com/?q=" + encodeURIComponent(item), "_blank");
+
+        historyList.appendChild(li);
+    });
+}
+
+searchForm.addEventListener("submit", function() {
+    const search = searchInput.value.trim();
+
+    if (search) {
+        history = history.filter(item => item !== search);
+        history.unshift(search);
+        history = history.slice(0, 10);
+
+        localStorage.setItem("danxHistory", JSON.stringify(history));
+    }
+});
+
+displayHistory();document.getElementById("clearHistory").addEventListener("click", function() {
+    history = [];
+    localStorage.removeItem("danxHistory");
+    displayHistory();
+});
+</script></body>
+</html> <section id="accueil">
+    <h2>Welcome to DANX TECHNOLOGY</h2>
+    <p>Building Tomorrow's Technology.</p>
+    <p>Nous créons des solutions technologiques pour connecter le monde.</p><button>Explore DANX</button>
+</section>
+<section id="apropos">
+    <h2>About DANX TECHNOLOGY</h2>
+    <p>DANX TECHNOLOGY is an innovative technology company.</p>
+    <p>Our mission is to create digital solutions for the world.</p>
+</section></section>
+
+<section id="apps">
+    <h2>Our Applications</h2>
+    <div class="app">
+        <h3>Life AI</h3>
+        <p>Your personal intelligent assistant.</p>
+    </div><a href="#" class="app-button">Discover Project</a><div class="app">
+    <a href="danx-search.html?test=1">DANX Search</a>
+    <p>Discover the world through intelligent search.</p>
+</div><a href="#" class="app-button">Discover Project</a>
+    <div class="app">
+        <h3>DanX Connect</h3>
+        <p>Connect with people around the world.</p>
+    </div><a href="#" class="app-button">Discover Project</a>
+    <div class="app">
+        <h3>DanX Social</h3>
+        <p>Share your world with everyone.</p>
+    </div><a href="#" class="app-button">Discover Project</a>
+<section id="about">
+    <h2>About Us</h2>
+    <p>DANX TECHNOLOGY is building tomorrow's technology.</p>
+</section>
+
+
+    <h2>Contact Us</h2>
+</body><section style="text-align:center; padding:50px; background:#050b16; color:white;">
+    <h1>WELCOME TO <span>DANX</span> SEARCH</h1>
+    <p>Discover information. Explore the world.</p><form action="https://duckduckgo.com/" method="GET" target="_blank">
+    <input type="search" name="q" id="danxInput" placeholder="Search anything..." list="danxSuggestions" required style="width:80%; max-width:500px; padding:15px; border-radius:30px; border:2px solid #0a192f; font-size:16px; outline:none;">
+
+<datalist id="danxSuggestions">
+    <option value="Artificial Intelligence">
+    <option value="Technology">
+    <option value="Science">
+    <option value="Programming">
+    <option value="Robotics">
+</datalist>
+    <button type="submit" style="background:#0a192f; color:white; padding:13px 28px; border:none; border-radius:25px; font-size:16px; font-weight:bold; cursor:pointer;">Search</button><button type="reset" style="background:#0a192f; color:white; padding:13px 28px; border:2px solid #168bff; border-radius:25px; font-size:16px; font-weight:bold; cursor:pointer;">Clear</button>
+    </form><p class="danx-footer">Powered by DANX TECHNOLOGY</p><div id="danxHistory">
+    <h3>Recent Searches</h3>
+    <ul id="historyList"></ul><button type="button" id="clearHistory">Clear History</button>
+</div>
+</section><footer>
+    <p>© 2026 DANX TECHNOLOGY. All rights reserved.</p>
+    <p>Building technology for the future.</p>
+</footer><section id="contact">
+    <p>
+Get in touch with DANX TECHNOLOGY. We are always ready to hear your ideas, questions and suggestions. Let's build the future together.
+    </p>
+    <p>Email: contact@danx.com</p><a href="#applications">Explore Our Applications</a>
+</section></html>

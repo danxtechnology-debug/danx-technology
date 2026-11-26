@@ -1,0 +1,244 @@
+.search-page {
+    background: #050b18;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.search-page header {
+    background: #0a192f;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.search-page header h1 {
+    color: #008cff;
+    font-size: 30px;
+}
+
+.search-page section {
+    padding: 30px 20px;
+    line-height: 1.8;
+}
+
+.search-page section h2 {
+    color: #008cff;
+    margin-top: 25px;
+}
+
+.search-page a {
+    color: white;
+    background: #0a192f;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080d1a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    color: #ffffff;
+}
+
+p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+button {
+    background-color: #0b1f3a;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: black;
+}nav {
+    background-color: #0A192F;
+    padding: 15px;
+    text-align: center;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 16px;}nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00aaff;
+}.app {
+    background-color: #0b1f3a;
+    border: 1px solid white;
+    padding: 15px;
+    margin: 10px 15px;
+    text-align: center;
+border-bottom: 1px solid white;
+border-radius: 12px;}
+.app h3 {
+    margin: 0;
+    color: white;
+}
+
+.app:first-of-type {
+    border-top: 1px solid white;
+}.app h3 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 10px;
+}.app p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.6;
+}.app:hover {
+    background-color: #12345a;
+    transform: translateY(-3px);
+    transition: 0.3s;
+}#about {
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #102a48;
+    border-radius: 12px;
+    margin: 20px 15px;
+}
+
+#about p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.7;
+}#contact {
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #0b1f3a;
+    border-radius: 12px;
+    margin: 20px 15px;
+}
+
+#contact p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.7;
+}footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+}section {
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+    line-height: 1.6;
+}.app-button {
+    display: inline-block;
+    background: #0a192f;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.app-button:hover {
+    background: #007bff;
+    transform: translateY(-3px);
+}.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px auto;
+    max-width: 500px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #008cff;
+    background: #ffffff;
+    color: #000000;
+}
+
+.search-box button {
+    padding: 14px 22px;
+    background: #008cff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}button:active {
+    background: #0a192f !important;
+    color: white !important;
+}@media (max-width: 600px) {
+    #danxInput {
+        width: 90% !important;
+        box-sizing: border-box;
+        margin-bottom: 12px;
+    }
+
+    button {
+        margin: 5px;
+        min-width: 100px;}
+    }@media (max-width: 600px) {
+    #danxInput {
+        display: block;
+        width: 90% !important;
+        max-width: 400px;
+        margin: 0 auto 15px;
+        box-sizing: border-box;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    form button {
+        width: 180px;
+    }
+}#danxHistory {
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 500px;
+    background: #0a192f;
+    border: 1px solid #168bff;
+    border-radius: 18px;
+    color: white;
+    text-align: center;
+}
+
+#historyList {
+    list-style: none;
+    padding: 0;
+}
+
+#historyList li {
+    background: #111c2e;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}#historyList li:active {
+    background: #168bff;
+    color: white;
+    transform: scale(0.98);
+}
